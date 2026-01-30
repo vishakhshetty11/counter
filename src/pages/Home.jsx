@@ -26,7 +26,7 @@ function Home() {
           <button style={{
             height: "45px", backgroundColor: "#e3e3e3", border: "1px solid black",
             color: "black", marginTop: "15px", marginRight: "15px"
-          }} onClick={handleButtonClick}>Decement</button>
+          }} onClick={handleButtonClick}>Decrement</button>
         </div>
       </div>
     </div>
